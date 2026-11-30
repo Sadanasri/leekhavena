@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  lekhavaani:
+    build: .
+    container_name: lekhavaani
+    ports:
+      - "5000:5000"
+    volumes:
+      - lekhavaani_data:/app/data
+    environment:
+      - NODE_ENV=production
+      - PORT=5000
+      - DB_PATH=/app/data/lekhavaani.db
+    restart: unless-stopped
+
+volumes:
+  lekhavaani_data:
+    driver: local

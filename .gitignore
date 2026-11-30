@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Database
+server/lekhavaani.db
+server/lekhavaani.db-shm
+server/lekhavaani.db-wal
+*.db
+
+# React build
+client/build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
